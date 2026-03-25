@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Quote Generator</title>
+  <style>
+    body { font-family: Arial; text-align: center; margin-top: 100px; }
+    button { padding: 10px 20px; font-size: 16px; }
+    #quote { margin: 20px; font-size: 20px; color: #333; }
+  </style>
+</head>
+<body>
+
+<h1>Random Quote Generator</h1>
+<div id="quote">Click the button to see a quote</div>
+<button onclick="newQuote()">New Quote</button>
+
+<script>
+  const quotes = [
+    "Believe in yourself!",
+    "Stay hungry, stay foolish.",
+    "Do what you love.",
+    "Never give up.",
+    "Dream big, work hard."
+  ];
+
+  function newQuote() {
+    const random = Math.floor(Math.random() * quotes.length);
+    document.getElementById("quote").innerText = quotes[random];
+  }
+</script>
+
+</body>
+</html>
